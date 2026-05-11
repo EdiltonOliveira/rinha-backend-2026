@@ -1,0 +1,7 @@
+{
+    "participants": ["Edilton Oliveira"],
+    "social": ["https://github.com/EdiltonOliveira", "https://www.linkedin.com/in/ediltonpwd/"],
+    "source-code-repo": "https://github.com/EdiltonOliveira/rinha-backend-2026",
+    "stack": ["go", "postgres", "nginx", "redis"],
+    "open_to_work": true
+}
